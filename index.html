@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dhan Bahadur Khattri | Data engineering, Python and SQL</title>
+<meta name="description" content="Computer engineering student in Bhaktapur, Nepal, building data pipelines and databases with Python, SQL, Airflow and Snowflake.">
+<link rel="canonical" href="https://dhanbahadurkhattri.com.np/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dhan Bahadur Khattri">
+<meta property="og:description" content="Data pipelines, databases and the projects behind them.">
+<meta property="og:url" content="https://dhanbahadurkhattri.com.np/">
+<meta property="og:image" content="https://dhanbahadurkhattri.com.np/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dhan Bahadur Khattri, beside an illustration of a five-storey pagoda in the rain">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#123f54">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/mukta-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Dhan Bahadur Khattri","url":"https://dhanbahadurkhattri.com.np/","description":"Computer engineering student building data pipelines and databases.","address":{"@type":"PostalAddress","addressLocality":"Bhaktapur","addressCountry":"NP"},"affiliation":{"@type":"CollegeOrUniversity","name":"Khwopa College of Engineering"},"knowsAbout":["Data engineering","Python","SQL","Apache Airflow","Snowflake","PostgreSQL"],"sameAs":["https://github.com/Dhan-Khattri","https://www.linkedin.com/in/dhan-bahadur-khattri"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+
+<header class="hero" id="top">
+<svg class="scene" viewBox="0 0 1200 800" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#123f54"/><stop offset="1" stop-color="#2c6d84"/></linearGradient><radialGradient id="g" cx="930" cy="540" r="390" gradientUnits="userSpaceOnUse"><stop stop-color="#ffd98a"/><stop offset=".4" stop-color="#c9b98f" stop-opacity=".6"/><stop offset="1" stop-color="#2c6d84" stop-opacity="0"/></radialGradient></defs><path fill="url(#s)" d="M0 0h1200v800H0z"/><path fill="url(#g)" d="M0 0h1200v800H0z"/><path fill="#3f7c90" d="M0 640C150 590 260 600 380 570S600 610 720 560S960 590 1060 545S1160 560 1200 550V800H0z"/><path fill="#28647a" d="M0 670C120 640 240 655 370 625S620 660 760 615S1040 640 1200 600V800H0z"/><path fill="#1b5167" d="M0 690C200 655 340 690 520 662S900 680 1200 650V800H0z"/><path class="rain" d="M523 -83l-2 9M851 -38l-2 9M224 -143l-2 9M862 -20l-3 13M160 -104l-4 18M1139 -68l-3 13M393 -133l-3 13M479 -154l-4 18M573 -91l-2 9M377 -81l-3 13M802 -138l-4 18M731 -61l-4 18M549 -115l-2 9M1009 -89l-2 9M1161 -84l-2 9M637 -14l-4 18M678 -30l-2 9M887 -52l-4 18M630 -50l-3 13M370 -101l-3 13M571 -149l-2 9M134 -42l-4 18M614 -28l-4 18M1005 -73l-2 9M440 -143l-3 13M455 -48l-3 13M416 -69l-3 13M1245 -78l-4 18M1183 -110l-3 13M246 -145l-4 18M508 -89l-4 18M526 -129l-3 13M403 -86l-3 13M92 -150l-3 13M483 77l-2 9M811 122l-2 9M184 17l-2 9M822 140l-3 13M120 56l-4 18M1099 92l-3 13M353 27l-3 13M439 6l-4 18M533 69l-2 9M337 79l-3 13M762 22l-4 18M691 99l-4 18M509 45l-2 9M969 71l-2 9M1121 76l-2 9M597 146l-4 18M638 130l-2 9M847 108l-4 18M590 110l-3 13M330 59l-3 13M531 11l-2 9M94 118l-4 18M574 132l-4 18M965 87l-2 9M400 17l-3 13M415 112l-3 13M376 91l-3 13M1205 82l-4 18M1143 50l-3 13M206 15l-4 18M468 71l-4 18M486 31l-3 13M363 74l-3 13M52 10l-3 13M443 237l-2 9M771 282l-2 9M144 177l-2 9M782 300l-3 13M80 216l-4 18M1059 252l-3 13M313 187l-3 13M399 166l-4 18M493 229l-2 9M297 239l-3 13M722 182l-4 18M651 259l-4 18M469 205l-2 9M929 231l-2 9M1081 236l-2 9M557 306l-4 18M598 290l-2 9M807 268l-4 18M550 270l-3 13M290 219l-3 13M491 171l-2 9M54 278l-4 18M534 292l-4 18M925 247l-2 9M360 177l-3 13M375 272l-3 13M336 251l-3 13M1165 242l-4 18M1103 210l-3 13M166 175l-4 18M428 231l-4 18M446 191l-3 13M323 234l-3 13M12 170l-3 13M403 397l-2 9M731 442l-2 9M104 337l-2 9M742 460l-3 13M40 376l-4 18M1019 412l-3 13M273 347l-3 13M359 326l-4 18M453 389l-2 9M257 399l-3 13M682 342l-4 18M611 419l-4 18M429 365l-2 9M889 391l-2 9M1041 396l-2 9M517 466l-4 18M558 450l-2 9M767 428l-4 18M510 430l-3 13M250 379l-3 13M451 331l-2 9M14 438l-4 18M494 452l-4 18M885 407l-2 9M320 337l-3 13M335 432l-3 13M296 411l-3 13M1125 402l-4 18M1063 370l-3 13M126 335l-4 18M388 391l-4 18M406 351l-3 13M283 394l-3 13M-28 330l-3 13M363 557l-2 9M691 602l-2 9M64 497l-2 9M702 620l-3 13M0 536l-4 18M979 572l-3 13M233 507l-3 13M319 486l-4 18M413 549l-2 9M217 559l-3 13M642 502l-4 18M571 579l-4 18M389 525l-2 9M849 551l-2 9M1001 556l-2 9M477 626l-4 18M518 610l-2 9M727 588l-4 18M470 590l-3 13M210 539l-3 13M411 491l-2 9M-26 598l-4 18M454 612l-4 18M845 567l-2 9M280 497l-3 13M295 592l-3 13M256 571l-3 13M1085 562l-4 18M1023 530l-3 13M86 495l-4 18M348 551l-4 18M366 511l-3 13M243 554l-3 13M-68 490l-3 13M323 717l-2 9M651 762l-2 9M24 657l-2 9M662 780l-3 13M-40 696l-4 18M939 732l-3 13M193 667l-3 13M279 646l-4 18M373 709l-2 9M177 719l-3 13M602 662l-4 18M531 739l-4 18M349 685l-2 9M809 711l-2 9M961 716l-2 9M437 786l-4 18M478 770l-2 9M687 748l-4 18M430 750l-3 13M170 699l-3 13M371 651l-2 9M-66 758l-4 18M414 772l-4 18M805 727l-2 9M240 657l-3 13M255 752l-3 13M216 731l-3 13M1045 722l-4 18M983 690l-3 13M46 655l-4 18M308 711l-4 18M326 671l-3 13M203 714l-3 13M-108 650l-3 13" stroke="#d5ecf0" stroke-opacity=".32" stroke-width="2.5" stroke-linecap="round" fill="none"/><path fill="#8f3a29" d="M560 622h110v78h-110z"/><path fill="#6f2a1d" d="M639 622h31v78h-31z"/><path fill="#5c2219" d="M544 628L574 588L656 588L686 628Z"/><path fill="#35130f" d="M544 628L686 628L682 635L548 635Z"/><path fill="#35130f" d="M574 644h28v32h-28z"/><path fill="#ffc033" d="M578 648h20v24h-20z"/><path fill="#35130f" d="M628 644h28v32h-28z"/><path fill="#1c2c33" d="M632 648h20v24h-20z"/><path fill="#a1452f" d="M655 588h92v112h-92z"/><path fill="#7c3121" d="M721 588h26v112h-26z"/><path fill="#5c2219" d="M639 594L669 554L733 554L763 594Z"/><path fill="#35130f" d="M639 594L763 594L759 601L643 601Z"/><path fill="#35130f" d="M664 610h28v32h-28z"/><path fill="#ffc033" d="M668 614h20v24h-20z"/><path fill="#35130f" d="M710 610h28v32h-28z"/><path fill="#1c2c33" d="M714 614h20v24h-20z"/><path fill="#a1452f" d="M1118 580h120v120h-120z"/><path fill="#7c3121" d="M1204 580h34v120h-34z"/><path fill="#5c2219" d="M1102 586L1132 546L1224 546L1254 586Z"/><path fill="#35130f" d="M1102 586L1254 586L1250 593L1106 593Z"/><path fill="#35130f" d="M1134 602h28v32h-28z"/><path fill="#ffc033" d="M1138 606h20v24h-20z"/><path fill="#35130f" d="M1194 602h28v32h-28z"/><path fill="#1c2c33" d="M1198 606h20v24h-20z"/><path fill="#35130f" d="M1134 654h28v32h-28z"/><path fill="#1c2c33" d="M1138 658h20v24h-20z"/><path fill="#35130f" d="M1194 654h28v32h-28z"/><path fill="#ffc033" d="M1198 658h20v24h-20z"/><path fill="#a5533d" d="M730 678h400v22h-400z"/><path fill="#7f3626" d="M1010 678h120v22h-120z"/><path fill="#cf8466" d="M730 678h400v4h-400z"/><path fill="#b05c44" d="M749 656h362v22h-362z"/><path fill="#7f3626" d="M1002 656h109v22h-109z"/><path fill="#cf8466" d="M749 656h362v4h-362z"/><path fill="#a5533d" d="M768 634h324v22h-324z"/><path fill="#7f3626" d="M995 634h97v22h-97z"/><path fill="#cf8466" d="M768 634h324v4h-324z"/><path fill="#b05c44" d="M787 612h286v22h-286z"/><path fill="#7f3626" d="M987 612h86v22h-86z"/><path fill="#cf8466" d="M787 612h286v4h-286z"/><path fill="#a5533d" d="M806 590h248v22h-248z"/><path fill="#7f3626" d="M980 590h74v22h-74z"/><path fill="#cf8466" d="M806 590h248v4h-248z"/><path fill="#c98a6c" d="M903 678h54v22h-54z"/><path fill="#d79a7c" d="M905 656h50v22h-50z"/><path fill="#c98a6c" d="M907 634h46v22h-46z"/><path fill="#d79a7c" d="M909 612h42v22h-42z"/><path fill="#c98a6c" d="M911 590h38v22h-38z"/><path fill="#a8462f" d="M851 534h158v56h-158z"/><path fill="#7a2f20" d="M954 534h55v56h-55z"/><path fill="#35130f" d="M858 562h17v28h-17z"/><path fill="#35130f" d="M890 562h17v28h-17z"/><path fill="#ffc033" d="M921 562h17v28h-17z"/><path fill="#35130f" d="M953 562h17v28h-17z"/><path fill="#35130f" d="M985 562h17v28h-17z"/><path d="M851 579L801 558" stroke="#4a1a12" stroke-width="4"/><path d="M1009 579L1059 558" stroke="#4a1a12" stroke-width="4"/><path fill="#6b281c" d="M777 553Q826 554 865 526H995Q1034 554 1083 553L1078 563H782z"/><path fill="#471810" d="M956 526H995Q1034 554 1083 553L1078 563H991z"/><path d="M782 561H1078" stroke="#ffc033" stroke-width="3"/><path fill="#a8462f" d="M865 483h130v51h-130z"/><path fill="#7a2f20" d="M950 483h46v51h-46z"/><path fill="#35130f" d="M871 508h14v26h-14z"/><path fill="#35130f" d="M897 508h14v26h-14z"/><path fill="#ffc033" d="M923 508h14v26h-14z"/><path fill="#35130f" d="M949 508h14v26h-14z"/><path fill="#35130f" d="M975 508h14v26h-14z"/><path d="M865 524L823 504" stroke="#4a1a12" stroke-width="4"/><path d="M995 524L1037 504" stroke="#4a1a12" stroke-width="4"/><path fill="#6b281c" d="M803 499Q844 500 878 475H982Q1016 500 1057 499L1052 509H808z"/><path fill="#471810" d="M951 475H982Q1016 500 1057 499L1052 509H981z"/><path d="M808 507H1052" stroke="#ffc033" stroke-width="3"/><path fill="#a8462f" d="M878 437h103v46h-103z"/><path fill="#7a2f20" d="M945 437h36v46h-36z"/><path fill="#35130f" d="M886 460h19v23h-19z"/><path fill="#ffc033" d="M921 460h19v23h-19z"/><path fill="#35130f" d="M955 460h19v23h-19z"/><path d="M878 474L844 456" stroke="#4a1a12" stroke-width="4"/><path d="M982 474L1016 456" stroke="#4a1a12" stroke-width="4"/><path fill="#6b281c" d="M828 451Q861 452 892 429H968Q999 452 1032 451L1027 461H833z"/><path fill="#471810" d="M945 429H968Q999 452 1032 451L1027 461H971z"/><path d="M833 459H1027" stroke="#ffc033" stroke-width="3"/><path fill="#a8462f" d="M892 396h77v41h-77z"/><path fill="#7a2f20" d="M942 396h27v41h-27z"/><path fill="#35130f" d="M897 416h14v20h-14z"/><path fill="#ffc033" d="M923 416h14v20h-14z"/><path fill="#35130f" d="M949 416h14v20h-14z"/><path d="M892 429L864 413" stroke="#4a1a12" stroke-width="4"/><path d="M968 429L996 413" stroke="#4a1a12" stroke-width="4"/><path fill="#6b281c" d="M852 408Q877 409 904 388H956Q983 409 1008 408L1003 418H857z"/><path fill="#471810" d="M940 388H956Q983 409 1008 408L1003 418H961z"/><path d="M857 416H1003" stroke="#ffc033" stroke-width="3"/><path fill="#a8462f" d="M904 359h52v37h-52z"/><path fill="#7a2f20" d="M938 359h18v37h-18z"/><path fill="#ffc033" d="M916 378h29v18h-29z"/><path d="M904 389L884 375" stroke="#4a1a12" stroke-width="4"/><path d="M956 389L976 375" stroke="#4a1a12" stroke-width="4"/><path fill="#6b281c" d="M875 370Q893 371 926 351H934Q967 371 985 370L980 380H880z"/><path fill="#471810" d="M932 351H934Q967 371 985 370L980 380H952z"/><path d="M880 378H980" stroke="#ffc033" stroke-width="3"/><path fill="#ffc033" d="M921 354q0-12 6-15l3-22 3 22q6 3 6 15z"/><path fill="#0d2f40" d="M0 700h1200v100h-1200z"/><path fill="#ffc033" d="M0 700h1200v4h-1200z"/><path d="M12 722v12M36 722v12M60 722v12M84 722v12M108 722v12M132 722v12M156 722v12M180 722v12M204 722v12M228 722v12M252 722v12M276 722v12M300 722v12M324 722v12M348 722v12M372 722v12M396 722v12M420 722v12M444 722v12M468 722v12M492 722v12M516 722v12M540 722v12M564 722v12M588 722v12M612 722v12M636 722v12M660 722v12M684 722v12M708 722v12M732 722v12M756 722v12M780 722v12M804 722v12M828 722v12M852 722v12M876 722v12M900 722v12M924 722v12M948 722v12M972 722v12M996 722v12M1020 722v12M1044 722v12M1068 722v12M1092 722v12M1116 722v12M1140 722v12M1164 722v12M1188 722v12M12 748v12M36 748v12M60 748v12M84 748v12M108 748v12M132 748v12M156 748v12M180 748v12M204 748v12M228 748v12M252 748v12M276 748v12M300 748v12M324 748v12M348 748v12M372 748v12M396 748v12M420 748v12M444 748v12M468 748v12M492 748v12M516 748v12M540 748v12M564 748v12M588 748v12M612 748v12M636 748v12M660 748v12M684 748v12M708 748v12M732 748v12M756 748v12M780 748v12M804 748v12M828 748v12M852 748v12M876 748v12M900 748v12M924 748v12M948 748v12M972 748v12M996 748v12M1020 748v12M1044 748v12M1068 748v12M1092 748v12M1116 748v12M1140 748v12M1164 748v12M1188 748v12M12 774v12M36 774v12M60 774v12M84 774v12M108 774v12M132 774v12M156 774v12M180 774v12M204 774v12M228 774v12M252 774v12M276 774v12M300 774v12M324 774v12M348 774v12M372 774v12M396 774v12M420 774v12M444 774v12M468 774v12M492 774v12M516 774v12M540 774v12M564 774v12M588 774v12M612 774v12M636 774v12M660 774v12M684 774v12M708 774v12M732 774v12M756 774v12M780 774v12M804 774v12M828 774v12M852 774v12M876 774v12M900 774v12M924 774v12M948 774v12M972 774v12M996 774v12M1020 774v12M1044 774v12M1068 774v12M1092 774v12M1116 774v12M1140 774v12M1164 774v12M1188 774v12" stroke="#d5ecf0" stroke-width="4" stroke-linecap="round" opacity=".85"/></svg>
+  <nav aria-label="Main">
+    <a class="brand" href="#top">Dhan Khattri</a>
+    <div><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+  </nav>
+  <div class="intro">
+    <h1>Dhan Bahadur Khattri</h1>
+    <p>I build data pipelines that turn messy, scattered data into tables people can use. Computer engineering student in Bhaktapur, Nepal.</p>
+    <p class="acts"><a class="btn" href="#contact">Contact me</a><a class="btn line" href="https://github.com/Dhan-Khattri">GitHub</a><a class="btn line" href="https://www.linkedin.com/in/dhan-bahadur-khattri">LinkedIn</a></p>
+  </div>
+</header>
+
+<main>
+<section class="band" id="projects">
+  <h2>Projects</h2>
+  <article class="feature">
+    <div>
+      <h3>Automated weather ETL pipeline</h3>
+      <p>Pulls hourly and daily weather from a public API and loads it into Snowflake on a schedule, with no manual refresh. Raw warehouse tables hold temperature, rainfall, humidity and wind speed, ready for reporting and trend analysis.</p>
+      <p class="meta">Individual project · Python, Airflow, Docker, Snowflake</p>
+      <a class="more" href="https://github.com/Dhan-Khattri/airflow-snowflake-weather-pipeline">View the code on GitHub</a>
+    </div>
+    <div class="flow" role="img" aria-label="Weather API, then Python file staging, then Snowflake raw tables. Airflow schedules every step and Docker runs it.">
+      <ol><li><b>Weather API</b>Hourly and daily data</li><li><b>Python</b>Extracts and stages files</li><li><b>Snowflake</b>Raw warehouse tables</li></ol>
+      <p><b>Airflow</b> schedules every step, inside <b>Docker</b> containers</p>
+    </div>
+  </article>
+  <article class="feature nlp">
+    <div>
+      <h3>Hate speech detection in Romanized Nepali</h3>
+      <p>Nepali typed in Latin letters has few language resources. Our team scraped and curated a dataset from Reddit, then fine-tuned multilingual BERT to sort hate speech into offensive, gender-based and community-based classes. I contributed to data collection, preprocessing and model training.</p>
+      <p class="meta">Team project · mBERT, k-fold cross-validation</p>
+      <a class="more" href="https://github.com/Dhan-Khattri/Hate_SpeechDetection_Bert">View the code on GitHub</a>
+    </div>
+    <dl><div><dt>Samples collected</dt><dd>22,000+</dd></div><div><dt>Cross-validated accuracy</dt><dd>83.02%</dd></div><div><dt>Macro F1 score</dt><dd>0.81</dd></div></dl>
+  </article>
+  <div class="list">
+    <article><h3>UdyamTank</h3><p>Backend and database for a platform where investors, startups, interns and influencers each get their own workflow. I worked on the normalized schema, role-based API, authentication and input validation.</p><p class="meta">Team project · Backend, database design</p><a class="more" href="https://github.com/prashambanepali/HAL82-CodeCrafter">View the code on GitHub</a></article>
+    <article><h3>Social media website</h3><p>A Node.js backend and relational schema for posts, likes, comments and user search, with authentication and sessions, connected to a working frontend.</p><p class="meta">Individual project · Node.js, relational database</p><a class="more" href="https://github.com/Dhan-Khattri/node-project">View the code on GitHub</a></article>
+    <article><h3>London’s travel network</h3><p>Twelve years of Transport for London journeys, queried to rank the most used transport types, the five busiest months for the Emirates Air Line and the five quietest years for the Underground and DLR.</p><p class="meta">Individual project · Snowflake SQL</p></article>
+    <article><h3>Students’ mental health</h3><p>How length of stay relates to depression, social connectedness and acculturative stress among international students. Average scores suggested that longer stays go with better mental health.</p><p class="meta">Individual project · SQL</p></article>
+  </div>
+</section>
+
+<section class="band brick" id="experience">
+  <div class="split">
+    <div><h2>Experience</h2><p class="role">Data intern at <a href="https://veelapp.com">Veel</a></p><p>June to September 2026</p></div>
+    <ul>
+      <li>Built, deployed and maintained automated pipelines that turned unstructured web and social media data into structured datasets.</li>
+      <li>Designed validation steps that catch edge cases and keep records consistent across sources.</li>
+      <li>Raised throughput with parallel processing, session management and better use of resources.</li>
+      <li>Cleaned and organized prospect data into ready-to-use lead lists.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="skills">
+  <div class="split">
+    <h2>Skills</h2>
+    <dl class="skills">
+      <div><dt>Data engineering</dt><dd>Apache Airflow, Kafka, ETL, data warehousing</dd></div>
+      <div><dt>Databases</dt><dd>PostgreSQL, Snowflake</dd></div>
+      <div><dt>Programming</dt><dd>Python, SQL, Pandas, NumPy</dd></div>
+      <div><dt>Tools</dt><dd>Git, Docker, Excel</dd></div>
+      <div><dt>Web</dt><dd>HTML, CSS</dd></div>
+      <div><dt>Languages</dt><dd>Nepali (native), English and Hindi (fluent)</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band tint" id="education">
+  <div class="halves">
+    <div><h2>Education</h2>
+      <ul class="rows">
+        <li><b>Bachelor in Computer Engineering</b><span>Khwopa College of Engineering, Bhaktapur</span><span>2022 to present, graduating April 2027</span></li>
+        <li><b>+2 Science (Computer)</b><span>Global School of Science, Old Baneshwor</span><span>2020 to 2022</span></li>
+        <li><b>Secondary Education Examination</b><span>New Life Boarding School, Galkot, Baglung</span><span>2010 to 2020</span></li>
+      </ul></div>
+    <div><h2>Training</h2>
+      <ul class="rows certs">
+        <li><b>AWS Fundamentals Workshop</b><span>Khwopa College of Engineering, August 2025</span></li>
+        <li><b><a href="https://www.datacamp.com/completed/statement-of-accomplishment/track/854f7ef0b8e4311e89378bfd78e045026b08a286">Associate Data Engineer in SQL</a></b><span>DataCamp, July 2025</span></li>
+        <li><b>Intermediate Python</b><span>DataCamp, July 2025</span></li>
+        <li><b>Introduction to Python</b><span>DataCamp, May 2025</span></li>
+        <li><b>Backend Development in Node.js</b><span>Khwopa College of Engineering, February 2025</span></li>
+        <li><b>SCCP</b><span>Khwopa College of Engineering, December 2024</span></li>
+        <li><b>Software Fellowship</b><span>LOCUS at IOE, July 2024</span></li>
+      </ul></div>
+  </div>
+</section>
+</main>
+
+<footer class="band" id="contact">
+  <div class="halves">
+    <div>
+      <h2>Have data that needs sorting out?</h2>
+      <p>Write to me about data engineering roles, projects or collaborations. Use the form, or email me directly.</p>
+      <a class="mail" href="mailto:bkhattri16@gmail.com">bkhattri16@gmail.com</a>
+    </div>
+    <form id="contact-form" action="https://formsubmit.co/0eb14481f971e44d7221107d3c228c44" method="POST">
+      <input type="hidden" name="_subject" value="New message from dhanbahadurkhattri.com.np">
+      <input type="hidden" name="_template" value="table">
+      <p class="trap" aria-hidden="true"><label>Leave this empty <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
+      <label for="cf-name">Your name</label>
+      <input id="cf-name" name="name" autocomplete="name" maxlength="100" required>
+      <label for="cf-email">Your email</label>
+      <input id="cf-email" name="email" type="email" autocomplete="email" maxlength="200" required>
+      <label for="cf-message">Message</label>
+      <textarea id="cf-message" name="message" rows="5" maxlength="5000" required></textarea>
+      <button class="btn" type="submit">Send message</button>
+      <p id="cf-status" role="status"></p>
+      <p class="note">Messages are delivered to my inbox by FormSubmit.</p>
+    </form>
+  </div>
+  <p class="foot"><span>Dhan Bahadur Khattri, Bhaktapur, Nepal</span><a href="https://github.com/Dhan-Khattri">GitHub</a><a href="https://www.linkedin.com/in/dhan-bahadur-khattri">LinkedIn</a></p>
+</footer>
+<script src="contact.js" defer></script>
+</body>
+</html>
